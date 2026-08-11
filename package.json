@@ -1,0 +1,58 @@
+{
+  "name": "@chiphoton/codex-project",
+  "version": "0.1.4",
+  "description": "Inspect and manage local ChatGPT/Codex Desktop projects safely.",
+  "type": "module",
+  "bin": {
+    "codex-project": "dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "docs/CLI_CONTRACT.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "npm run build --silent && node --enable-source-maps dist/cli.js",
+    "lint": "biome lint src test scripts vitest.config.ts",
+    "package": "node scripts/package.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "check": "npm run lint && npm run typecheck && npm test && npm run build",
+    "prepack": "npm run build"
+  },
+  "keywords": [
+    "codex",
+    "chatgpt",
+    "cli",
+    "projects"
+  ],
+  "author": "chiphoton",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "dependencies": {
+    "commander": "14.0.3",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.8",
+    "@types/node": "20.19.43",
+    "typescript": "7.0.2",
+    "vitest": "4.1.10"
+  }
+}

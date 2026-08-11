@@ -1,0 +1,26 @@
+# Dependencies and generated output
+node_modules/
+dist/
+build/
+coverage/
+*.tgz
+*.tsbuildinfo
+
+# Local caches and verification artifacts
+.npm-cache/
+.verification/
+
+# Logs and local environment files
+*.log
+npm-debug.log*
+.env
+.env.*
+!.env.example
+
+# Never commit live Codex state
+.codex/
+.codex-global-state.json*
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db

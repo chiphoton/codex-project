@@ -1,0 +1,38 @@
+{
+  "format": "codex-project-export",
+  "schemaVersion": 1,
+  "createdAt": "2026-08-11T12:34:56.789+08:00",
+  "projects": [
+    {
+      "project": {
+        "id": "11111111-1111-4111-8111-111111111111",
+        "name": "Alpha",
+        "rootPaths": ["/Users/example/work/alpha"],
+        "createdAt": 1770000000000,
+        "updatedAt": 1770000001000
+      },
+      "visibility": "visible",
+      "sidebarPosition": 1,
+      "pinned": false,
+      "wasSelected": true,
+      "hiddenRegistryEntry": null,
+      "threadProjectAssignments": {
+        "session-visible": "11111111-1111-4111-8111-111111111111"
+      },
+      "sidebarProjectThreadOrder": ["session-visible"],
+      "sessionIndexMetadata": {
+        "session-visible": { "title": "Sanitized example", "updatedAt": 1770000017000 }
+      },
+      "threadWorkspaceRootHints": {
+        "session-visible": "/Users/example/work/alpha"
+      },
+      "threadWritableRoots": {
+        "session-visible": ["/Users/example/work/alpha"]
+      },
+      "threadProjectlessOutputDirectories": {},
+      "scopedUiStateFragments": [
+        { "scope": "project", "value": { "collapsed": false } }
+      ]
+    }
+  ]
+}

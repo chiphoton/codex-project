@@ -1,0 +1,36 @@
+{
+  "local-projects": {
+    "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa": {
+      "id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "name": "Windows Alpha",
+      "rootPaths": ["C:\\Work\\Alpha"],
+      "createdAt": 1770000010000,
+      "updatedAt": 1770000011000
+    },
+    "cccccccc-cccc-4ccc-8ccc-cccccccccccc": {
+      "id": "cccccccc-cccc-4ccc-8ccc-cccccccccccc",
+      "name": "WSL Share",
+      "rootPaths": ["\\\\wsl$\\Ubuntu\\home\\example\\repo"],
+      "createdAt": 1770000012000,
+      "updatedAt": 1770000013000
+    }
+  },
+  "thread-project-assignments": {
+    "session-win-stale": "dddddddd-dddd-4ddd-8ddd-dddddddddddd"
+  },
+  "codex-project": {
+    "schemaVersion": 1,
+    "hiddenProjects": {
+      "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb": {
+        "project": {
+          "id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+          "name": "UNC Hidden",
+          "rootPaths": ["\\\\server\\share\\Repo"],
+          "createdAt": 1770000014000,
+          "updatedAt": 1770000015000
+        },
+        "hiddenAt": 1770000016000
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "local-projects": {
+    "11111111-1111-4111-8111-111111111111": {
+      "id": "11111111-1111-4111-8111-111111111111",
+      "name": "Alpha",
+      "rootPaths": ["/Users/example/work/alpha"],
+      "createdAt": 1770000000000,
+      "updatedAt": 1770000001000,
+      "futureProjectField": { "preserve": true }
+    },
+    "22222222-2222-4222-8222-222222222222": {
+      "id": "22222222-2222-4222-8222-222222222222",
+      "name": "Shared",
+      "rootPaths": ["/Users/example/work/shared-one"],
+      "createdAt": 1770000002000,
+      "updatedAt": 1770000003000
+    },
+    "33333333-3333-4333-8333-333333333333": {
+      "id": "33333333-3333-4333-8333-333333333333",
+      "name": "Shared",
+      "rootPaths": [
+        "/Users/example/work/shared-two",
+        "/Users/example/archive/shared-two"
+      ],
+      "createdAt": 1770000004000,
+      "updatedAt": 1770000005000
+    }
+  },
+  "project-order": [
+    "33333333-3333-4333-8333-333333333333",
+    "11111111-1111-4111-8111-111111111111",
+    "22222222-2222-4222-8222-222222222222"
+  ],
+  "selected-project": "11111111-1111-4111-8111-111111111111",
+  "pinned-project-ids": ["22222222-2222-4222-8222-222222222222"],
+  "thread-project-assignments": {
+    "session-visible": "11111111-1111-4111-8111-111111111111",
+    "session-hidden": "44444444-4444-4444-8444-444444444444",
+    "session-stale": "55555555-5555-4555-8555-555555555555"
+  },
+  "projectless-thread-ids": ["session-projectless"],
+  "sidebar-project-thread-orders": {
+    "11111111-1111-4111-8111-111111111111": ["session-visible"],
+    "44444444-4444-4444-8444-444444444444": ["session-hidden"]
+  },
+  "thread-workspace-root-hints": {
+    "session-visible": "/Users/example/work/alpha"
+  },
+  "thread-writable-roots": {
+    "session-visible": ["/Users/example/work/alpha", "/private/tmp/example"]
+  },
+  "thread-projectless-output-directories": {
+    "session-projectless": "/Users/example/output"
+  },
+  "electron-persisted-atom-state": {
+    "project:11111111-1111-4111-8111-111111111111": {
+      "collapsed": false
+    }
+  },
+  "codex-project": {
+    "schemaVersion": 1,
+    "hiddenProjects": {
+      "44444444-4444-4444-8444-444444444444": {
+        "project": {
+          "id": "44444444-4444-4444-8444-444444444444",
+          "name": "Hidden",
+          "rootPaths": ["/Users/example/work/hidden"],
+          "createdAt": 1770000006000,
+          "updatedAt": 1770000007000
+        },
+        "hiddenAt": 1770000008000,
+        "priorSidebarPosition": 2
+      }
+    }
+  },
+  "future-top-level": {
+    "__proto__": { "preserved": true },
+    "nested": [1, "two", null]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "local-projects": {
+    "11111111-1111-4111-8111-111111111111": {
+      "id": "11111111-1111-4111-8111-111111111111",
+      "name": "Current Shape",
+      "rootPaths": ["/virtual/current-shape"],
+      "createdAt": 1,
+      "updatedAt": 2
+    }
+  },
+  "project-order": ["11111111-1111-4111-8111-111111111111"],
+  "selected-project": {
+    "type": "local",
+    "projectId": "11111111-1111-4111-8111-111111111111"
+  },
+  "pinned-project-ids": [],
+  "thread-project-assignments": {
+    "session-current": {
+      "projectKind": "local",
+      "projectId": "11111111-1111-4111-8111-111111111111",
+      "cwd": "/virtual/current-shape",
+      "pendingCoreUpdate": false
+    }
+  },
+  "projectless-thread-ids": [],
+  "sidebar-project-thread-orders": {
+    "11111111-1111-4111-8111-111111111111": {
+      "threadIds": ["session-current"]
+    }
+  },
+  "thread-workspace-root-hints": {
+    "session-current": "/virtual/current-shape"
+  },
+  "thread-writable-roots": {
+    "session-current": ["/virtual/current-shape"]
+  },
+  "thread-projectless-output-directories": {},
+  "electron-persisted-atom-state": {},
+  "future-top-level": {
+    "preserved": true
+  }
+}
