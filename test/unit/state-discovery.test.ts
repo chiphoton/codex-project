@@ -54,4 +54,21 @@ describe("state discovery", () => {
         "C:\\work\\tests\\fixture-home\\.codex-global-state.json",
     });
   });
+
+  it("keeps absolute Windows Codex home unchanged in posix-mode resolution", () => {
+    expect(
+      resolveStateLocation({
+        codexHome: "C:\\Users\\Example\\AppData\\Local\\Temp\\codex-home",
+        cwd: "D:\\work\\repo",
+        env: {},
+        platform: "posix",
+        userHome: "/Users/example",
+      }),
+    ).toEqual({
+      codexHome: "C:\\Users\\Example\\AppData\\Local\\Temp\\codex-home",
+      configDirectory: "/Users/example/.config/codex-project",
+      stateFile:
+        "C:\\Users\\Example\\AppData\\Local\\Temp\\codex-home/.codex-global-state.json",
+    });
+  });
 });

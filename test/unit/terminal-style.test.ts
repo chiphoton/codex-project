@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { detectTerminalStyle } from "../../src/terminal/style.js";
+import { detectTerminalStyle, folderLink } from "../../src/terminal/style.js";
 
 describe("terminal style detection", () => {
   it("enables colors and hyperlinks for an interactive terminal", () => {
@@ -45,5 +45,13 @@ describe("terminal style detection", () => {
         isTTY: false,
       }),
     ).toEqual({ colors: true, hyperlinks: true });
+  });
+
+  it("formats absolute paths into stable file hyperlinks", () => {
+    const linked = folderLink("/work/rose garden", {
+      colors: false,
+      hyperlinks: true,
+    });
+    expect(linked).toContain("\u001B]8;;file:///work/rose%20garden\u001B\\");
   });
 });

@@ -106,7 +106,15 @@ export function folderLink(
     { tone: "folder", underline: options.hyperlinks === true },
     options,
   );
-  return hyperlink(text, pathToFileURL(folder).href, options);
+  const normalized = folder.replaceAll("\\", "/");
+  const uri = /^[A-Za-z]:\//.test(normalized)
+    ? `file:///${encodeURI(normalized)}`
+    : normalized.startsWith("//")
+      ? `file:${encodeURI(normalized)}`
+      : normalized.startsWith("/")
+        ? `file://${encodeURI(normalized)}`
+      : pathToFileURL(folder).href;
+  return hyperlink(text, uri, options);
 }
 
 export interface DetectTerminalStyleOptions {
