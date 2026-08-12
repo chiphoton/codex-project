@@ -20,6 +20,10 @@ function nativePlatform(): PathPlatform {
   return process.platform === "win32" ? "win32" : "posix";
 }
 
+function isAbsolutePath(value: string): boolean {
+  return path.posix.isAbsolute(value) || path.win32.isAbsolute(value);
+}
+
 export function resolveStateLocation(
   options: StateLocationOptions = {},
 ): StateLocation {
@@ -38,7 +42,9 @@ export function resolveStateLocation(
     throw new Error("Codex home must not be empty");
   }
 
-  const codexHome = parser.resolve(cwd, configuredHome);
+  const codexHome = isAbsolutePath(configuredHome)
+    ? configuredHome
+    : parser.resolve(cwd, configuredHome);
   return {
     codexHome,
     configDirectory: parser.join(userHome, ".config", "codex-project"),

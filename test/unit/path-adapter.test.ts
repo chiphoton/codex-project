@@ -25,6 +25,10 @@ describe("POSIX path adapter", () => {
     expect(paths.normalize("/")).toBe("/");
   });
 
+  it("preserves absolute Windows paths in POSIX mode", () => {
+    expect(paths.normalize("C:\\Work\\Alpha\\")).toBe("C:\\Work\\Alpha");
+  });
+
   it("keeps POSIX comparisons case-sensitive", () => {
     expect(paths.equals("/Work/Alpha", "/Work/Alpha/")).toBe(true);
     expect(paths.equals("/Work/Alpha", "/work/alpha")).toBe(false);

@@ -23,10 +23,14 @@ function removeTrailingSeparators(
   value: string,
   parser: typeof path.posix | typeof path.win32,
 ): string {
-  const root = parser.parse(value).root;
+  const root = Math.max(
+    parser.parse(value).root.length,
+    path.posix.parse(value).root.length,
+    path.win32.parse(value).root.length,
+  );
   let end = value.length;
   while (
-    end > root.length &&
+    end > root &&
     (value[end - 1] === "/" || value[end - 1] === "\\")
   ) {
     end -= 1;
@@ -65,7 +69,7 @@ export function createPathAdapter(options: PathAdapterOptions): PathAdapter {
       options.platform,
       options.homeDirectory,
     );
-    const normalized = parser.isAbsolute(expanded)
+    const normalized = path.posix.isAbsolute(expanded) || path.win32.isAbsolute(expanded)
       ? parser.normalize(expanded)
       : parser.resolve(normalizedCwd, expanded);
     return removeTrailingSeparators(normalized, parser);
